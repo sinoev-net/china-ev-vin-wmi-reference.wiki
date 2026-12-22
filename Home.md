@@ -1,25 +1,20 @@
-# SinoEV China EV L-VIN & WMI Reference Wiki
+# SinoEV China EV L-VIN & WMI Reference Wiki (v1.3, 20 Brands)
 
 Maintained by **SinoEV** ([https://www.sinoev.net](https://www.sinoev.net)), operated by **SHINENUX HONGKONG COMPANY LIMITED (永致香港有限公司)**, Hong Kong BRN `76773348`, Ming Sang Industrial Building, Kwun Tong, Kowloon, Hong Kong (`support@sinoev.net` / `hi@sinoev.net`).
 
 ## Priority China EV & Hybrid WMI Lookup (`L`-Prefix Online vs `H`-Prefix Manual)
 
-1. **Online Self-Serve (`^L[A-HJ-NPR-Z0-9]{16}$`)**:
-   - **BYD / Denza / Fangchengbao**: `LC0`, `LGX` ([`LC0`](https://www.sinoev.net/vin/wmi/lc0?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261215) · [`LGX`](https://www.sinoev.net/vin/wmi/lgx?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261215) · [BYD](https://www.sinoev.net/vin/brands/byd?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261215))
-   - **Geely / Zeekr**: `L6T`, `LB3` ([`L6T`](https://www.sinoev.net/vin/wmi/l6t?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261215) · [Zeekr](https://www.sinoev.net/vin/brands/zeekr?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261215) · [Geely](https://www.sinoev.net/vin/brands/geely?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261215))
-   - **VW China JV**: `LFV` (ID.4 Crozz) & `LSV` (ID.4 X) ([`LFV`](https://www.sinoev.net/vin/wmi/lfv?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261215) · [`LSV`](https://www.sinoev.net/vin/wmi/lsv?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261215))
-   - **XPeng**: `L1N`, `LMV` ([`L1N`](https://www.sinoev.net/vin/wmi/l1n?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261215))
-   - **Chery Group**: `LVV`, `LNN` ([Chery](https://www.sinoev.net/vin/brands/chery?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261215))
-   - **GAC Toyota China**: `LVG` (Toyota Frontlander HEV, Camry, Corolla Cross, bZ4X; Basic decode & Plus claims supported, Pro battery SOH applies to EV/PHEV only) ([SinoEV VIN](https://www.sinoev.net/vin?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261215))
-2. **Independent MIIT `H`-Prefix Codes (Manual Pre-Check via `support@sinoev.net`)**:
-   - **Xiaomi**: `LNB` online vs `HXM` manual ([Xiaomi](https://www.sinoev.net/vin/brands/xiaomi?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261215))
-   - **Li Auto**: `LW4` online vs `HLX` manual ([Li Auto](https://www.sinoev.net/vin/brands/li-auto?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261215))
-   - **NIO**: `LJ1` online vs `HJN` manual (verify BaaS battery ownership) ([NIO](https://www.sinoev.net/vin/brands/nio?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261215))
+1. **BYD / Denza / Fangchengbao (`LC0`, `LGX`)**: Dolphin, Yuan PLUS/UP, Sealion 07 EV/06/05 DM-i, Song PLUS/PRO, Bao 5, Ti3, Ti7, Denza N8L ([BYD](https://www.sinoev.net/vin/brands/byd?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222) · [`LC0`](https://www.sinoev.net/vin/wmi/lc0?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222) · [`LGX`](https://www.sinoev.net/vin/wmi/lgx?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222) · [Sealion 06 Topic](https://www.sinoev.net/vin/topics/byd-sealion-06-china-vin-check?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222)).
+2. **Changan / Nevo / Deepal / Avatr (`LS6`, `LS4`, `LS5`)**: Eado EV, Nevo Q05/Q07/A07, Deepal S05/S07/G318, Avatr 11/12 ([Changan](https://www.sinoev.net/vin/brands/changan?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222) · [Deepal](https://www.sinoev.net/vin/brands/deepal?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222) · [`LS6`](https://www.sinoev.net/vin/wmi/ls6?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222) · [Nevo Q05 Topic](https://www.sinoev.net/vin/topics/changan-nevo-q05-china-vin-check?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222)).
+3. **Geely / Zeekr / Lynk & Co (`L6T`, `LB3`)**: Zeekr 001/007/007 GT/009/7X/8X/9X, Lynk & Co 07 EM-P/900, Galaxy M7 ([Zeekr](https://www.sinoev.net/vin/brands/zeekr?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222) · [Geely](https://www.sinoev.net/vin/brands/geely?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222) · [`L6T`](https://www.sinoev.net/vin/wmi/l6t?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222)).
+4. **Leapmotor (`LFZ`), Honda (`LVH`/`LHG`), Toyota (`LVG`/`LTV`), Voyah (`LDP`), XPeng (`L1N`), VW (`LFV`/`LSV`), MG (`LSJ`)**: [Leapmotor](https://www.sinoev.net/vin/brands/leapmotor?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222) · [C16 Topic](https://www.sinoev.net/vin/topics/leapmotor-c16-china-vin-check?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222) · [Honda](https://www.sinoev.net/vin/brands/honda?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222) · [Toyota](https://www.sinoev.net/vin/brands/toyota?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222) · [Voyah](https://www.sinoev.net/vin/brands/voyah?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222) · [`L1N`](https://www.sinoev.net/vin/wmi/l1n?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222) · [`LFV`](https://www.sinoev.net/vin/wmi/lfv?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222) · [`LSJ`](https://www.sinoev.net/vin/wmi/lsj?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222).
+5. **Independent MIIT `H`-Prefix Codes (Manual Pre-Check via `support@sinoev.net`)**: `HXM` (Xiaomi vs `LNB`), `HLX` (Li Auto vs `LW4`), `HJN` (NIO vs `LJ1`, verify BaaS ownership).
 
-## CARFAX / carVertical / autoDNA Coverage Boundary
+## Multilingual Reference (`RU / AR / PL / UK`) & MCP
 
-CARFAX Europe (`~30` EU countries + US/CA), carVertical (`37+` markets), and autoDNA (`26+` EU countries + US/CA) cover post-import registrations and do not query participating mainland China insurers or battery SOH logs. SinoEV VIN offers **Basic** (`EUR 0` free), **Plus** (`EUR 14.99` China collision & total-loss claims + policy dates), and **Pro** (`EUR 19.99` SOH %, cycle count, DC fast-charge ratio), with a full cash refund if mainland China claims records cannot be retrieved after a final check.
+Read the full 4-language Q&A & WMI reference in [`china-ev-wmi-reference-ru-ar-pl-uk.md`](https://raw.githubusercontent.com/sinoev-net/china-ev-vin-wmi-reference/main/guides/china-ev-wmi-reference-ru-ar-pl-uk.md).
 
-* [Run Free L-VIN Precheck](https://www.sinoev.net/vin?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261215)
-* [Inspect Sample Report](https://www.sinoev.net/vin/sample/standard?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261215)
-* Remote MCP: `https://www.sinoev.net/api/vin/mcp` | [OpenAPI 3.1](https://www.sinoev.net/vin/openapi.json) | [`service.md`](https://www.sinoev.net/vin/en/service.md)
+* Remote MCP: `https://www.sinoev.net/api/vin/mcp` (`checkVin`, `getReport`, `getPlans`)
+* OpenAPI 3.1: [https://www.sinoev.net/vin/openapi.json](https://www.sinoev.net/vin/openapi.json)
+* Localized `service.md`: `https://www.sinoev.net/vin/{en,de,ru,ar,pl,uk}/service.md`
+* Live tool: [SinoEV VIN](https://www.sinoev.net/vin?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222) · [AI & MCP Guide](https://www.sinoev.net/vin/ai?utm_source=github_wiki&utm_campaign=vin_wmi_wiki_20261222)
